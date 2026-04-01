@@ -2,6 +2,9 @@
 
 A lightweight floating app switcher bar for macOS that sits at the top of your screen. TopDock provides a clean, minimal alternative to the traditional Dock, showing only the currently visible application icons with smooth animations and multi-monitor support.
 
+<img width="270" height="48" alt="image" src="https://github.com/user-attachments/assets/1cf16566-8f90-424c-9cd4-34a528fdd39b" />
+
+
 ## Features
 
 • Floating bar at screen top showing running apps
